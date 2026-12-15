@@ -10,8 +10,9 @@
 
 | カテゴリ | 機材名 / 仕様 | 特徴 |
 | :--- | :--- | :--- |
-| **Guitar** | **Ibanez Q54** | ヘッドレス、6弦、HSS配列、Mono-Tuneブリッジ<br>※深いダウンチューニングにも対応 |
-| **Amp Simulator** | **BOSS GX-10** | マルチエフェクター / アンプシミュレーター |
+| **Main Guitar** | **ESP LTD EC-1007 Baritone EverTune** | 7弦、27インチバリトンスケール、EverTuneブリッジ（7弦 Drop A 運用） |
+| **Sub Guitar** | **Ibanez Q54** | ヘッドレス、6弦、HSS配列、Mono-Tuneブリッジ（Regular / Drop D 等） |
+| **Amp Simulator** | **BOSS GX-10 / TONE3000** | マルチエフェクター & アンプシミュレーター / NAMプラグイン環境 |
 | **Other** | シールド、ヘッドホン | 静音練習・モニタリング環境 |
 
 
